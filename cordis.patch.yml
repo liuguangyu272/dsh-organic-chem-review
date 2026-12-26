@@ -1,0 +1,4 @@
+- insert:
+    - id: organic-chem-review
+      name: 'dsh-organic-chem-review'
+      config: {}

@@ -1,0 +1,20 @@
+{
+  "toggleLabel": "Chem Figures",
+  "toggleOnTip": "Enabled: generate chemical structures or mechanisms on every answer (click to turn off, or /chem off)",
+  "toggleOffTip": "Click to enable automatic chemical structure and mechanism diagrams (/chem on)",
+  "toggleAriaOn": "Organic chemistry figures enabled, press to turn off",
+  "toggleAriaOff": "Organic chemistry figures disabled, press to turn on",
+  "drawing": "Rendering chemical diagram…",
+  "cardTitle": "Chemical Diagram",
+  "zoom": "Zoom",
+  "openFile": "Open file",
+  "openHtml": "Open study sheet",
+  "closePreview": "Close preview",
+  "previewDialog": "Chemical diagram preview",
+  "loadFailed": "Failed to load figure, click to retry",
+  "tabSteps": "Step-by-step",
+  "tabFull": "Full scheme",
+  "tabRoute": "Synthesis route",
+  "tabMechanism": "Key mechanism",
+  "offlineNotice": "Using built-in fixture or simplified scheme (install RDKit for arbitrary live structures)"
+}

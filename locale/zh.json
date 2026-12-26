@@ -1,0 +1,20 @@
+{
+  "toggleLabel": "有机配图",
+  "toggleOnTip": "已开启：每次解答自动生成化学结构或机理图（点击关闭，或输入 /chem off）",
+  "toggleOffTip": "点击开启：有机化学问答自动生成结构与机理图（/chem on）",
+  "toggleAriaOn": "有机配图已开启，点击关闭",
+  "toggleAriaOff": "有机配图已关闭，点击开启",
+  "drawing": "正在生成化学图示…",
+  "cardTitle": "化学结构与机理图",
+  "zoom": "放大",
+  "openFile": "打开原图",
+  "openHtml": "打开讲义页",
+  "closePreview": "关闭预览",
+  "previewDialog": "化学图示放大预览",
+  "loadFailed": "图片加载失败，点击重试",
+  "tabSteps": "分步机理",
+  "tabFull": "完整总图",
+  "tabRoute": "合成路线",
+  "tabMechanism": "关键机理",
+  "offlineNotice": "当前使用内置示例或简图（安装 RDKit 后可实时计算任意底物）"
+}

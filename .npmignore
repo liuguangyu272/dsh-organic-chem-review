@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+tests/
+.test-tmp/
+work/
+*.tgz
+.git/
+.github/

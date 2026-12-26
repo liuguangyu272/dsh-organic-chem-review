@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Organic Chem Review",
+    "zh": "有机化学复习与自动配图"
+  },
+  "plugins": [
+    {
+      "name": "dsh-organic-chem-review",
+      "title": {
+        "en": "Organic Chem Review",
+        "zh": "有机化学复习与自动配图"
+      },
+      "description": {
+        "en": "In-chat toggleable organic chemistry tutor that renders verified 2D structures, step-by-step curved-arrow mechanisms, and retrosynthesis routes inline.",
+        "zh": "可在聊天界面随时开关的有机化学复习插件：开启后自动生成二维键线式、红箭分步机理与双排合成路线图辅助讲解。"
+      },
+      "icon": "icon.svg",
+      "author": "liuguangyu272",
+      "homepage": "https://github.com/liuguangyu272/dsh-organic-chem-review#readme",
+      "repository": {
+        "url": "https://github.com/liuguangyu272/dsh-organic-chem-review"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798286400,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liuguangyu272/dsh-organic-chem-review"
+          },
+          "engines": {
+            "dsh": ">=0.1.1-rc.2 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
