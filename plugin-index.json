@@ -24,10 +24,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798286400,
+          "publishTimestamp": 1798291699,
           "source": {
             "type": "git",
-            "url": "https://github.com/liuguangyu272/dsh-organic-chem-review"
+            "url": "https://github.com/liuguangyu272/dsh-organic-chem-review",
+            "commit": "2e7daa29edbfaf4950e00a42bfaa6677d2cfead9"
           },
           "engines": {
             "dsh": ">=0.1.1-rc.2 <0.3.0"
